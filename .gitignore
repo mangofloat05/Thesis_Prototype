@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/
+*.log
+data/captures/
+data/drive_images/
+reports/
+docs/pdf_images/
+The Paper (1).pdf
